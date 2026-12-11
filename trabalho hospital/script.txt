@@ -1,0 +1,39 @@
+menu - print
+
+cadastro:
+- dict - dados do paciente (input)
+
+quartos:
+- disponibilizar a quantidade de quartos disponiveis
+- contabilizar
+
+internação: 
+- nome, telefone e data
+- internação (sim ou não)
+- chamar visualizar quartos
+- verificar (se está ocupado ou não)
+- realizar reserva
+- armazenar numero de pacientes internados
+
+
+liberação: 
+- permitir realizar alta.
+- alta (armazenar que o quarto está disponível)
+- chamar def quarto vai liberar o quarto
+- contabilizar de novo
+
+consulta:
+- nome, telefone, data, 
+- especialidade (pediatria, cardiologia, neurologia)
+- valores (150 pediatria, 120 demais)
+- var = total de consultas e quantidade de pessoas consultadas
+
+faturamento:
+- total geral de internações para calculo
+- 500,00 cada internação
+- consultas
+- contador
+- mostra numero total de consultas
+- mostra numero de internações
+- mostra total faturado de consultas e internações
+- total geral arrecadado

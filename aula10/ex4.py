@@ -1,0 +1,8 @@
+def operacoes (a, b):
+    return a+b, a-b, a*b, a/b
+
+soma, sub, mult, div = operacoes (10,2)
+print (f"Soma: {soma}")
+print (f"Subtração: {sub}")
+print (f"Multiplicação: {mult}")
+print (f"Divisão: {div}")
